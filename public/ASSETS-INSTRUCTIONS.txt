@@ -1,0 +1,5 @@
+Add these files to this public folder:
+- profile.jpg : your preferred professional photograph
+- Rupa-Sri-Resume.pdf : your latest resume PDF
+
+The app expects these exact filenames. Replace the photo whenever you want; keep the filename unchanged.
